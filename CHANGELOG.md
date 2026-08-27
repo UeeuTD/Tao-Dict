@@ -26,3 +26,8 @@ All notable changes to this project will be documented in this file.
 ### Fixed
 - Fixed an error caused by empty input.
 - Fixed a crash caused by missing part-of-speech information in some dictionary entries.
+
+## [v0.1.2] — ZERO  PARENTHESIS — 2026-08-27
+
+### Fixed
+- Fixed incorrect links in the README.

@@ -4,7 +4,7 @@ A command-line dictionary for the terminal.
 
 基于 [ECDICT](https://github.com/skywind3000/ECDICT) SQLite 数据库。
 
-**Lauguage:** English | [简体中文]((README_zh-CN.md))
+**Lauguage:** English | [简体中文](README_zh-CN.md)
 
 ## Features
 
