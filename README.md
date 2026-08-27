@@ -1,17 +1,19 @@
 # Tao-dict
 
-一个运行在命令行中的英汉词典。
+A command-line dictionary for the terminal.
 
 基于 [ECDICT](https://github.com/skywind3000/ECDICT) SQLite 数据库。
 
+**Lauguage:** English | [简体中文]((README_zh-CN.md))
+
 ## Features
 
-- 命令行查询英文单词
-- 显示音标
-- 显示词性及词性比例
-- 显示中文释义
-- 本地运行，不需要翻译 API
-- 基于 SQLite，查询速度快
+- Look up English word from command line
+- Display phonetic transcriptions
+- Display parts of speech and their proportion
+- Display Chinese definition
+- Runs locally without requiring a translation API
+- Built on SQLite for fast lookup
 
 ## Installation
 
@@ -22,23 +24,23 @@ pip install -e .
 ```
 
 ## Usage
-例如：
+Example：
 ```Bash
 dict profound
 ```
-输出：
-```
-profound
-/prә'faund/
-形容词 100%
-a. 极深的, 深厚的, 深刻的, 渊博的
+Output：
+```text
+profound            #Origin word to look up
+/prә'faund/         #Phonetic transcriptions
+形容词 100%          #Parts of speech and their proportion
+a. 极深的, 深厚的, 深刻的, 渊博的       #Chinese definition
 ```
 
 ## Database
-本项目使用 [ECDICT](https://github.com/skywind3000/ECDICT/) 作为英汉词典数据库。
+Tao-Dict uses [ECDICT](https://github.com/skywind3000/ECDICT/) as its English-Chinese database.
 
-数据库文件默认位于：
+The database file should be located at：
 ```
 ~/.local/share/cli-dict/dict.db
 ```
-请先准备 ECDICT SQLite 数据库。
+Please prepare ECDICT SQLite first.

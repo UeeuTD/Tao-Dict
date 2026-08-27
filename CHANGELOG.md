@@ -2,7 +2,7 @@
 
 All notable changes to this project will be documented in this file.
 
-## [v0.1.0] — ZERO
+## [v0.1.0] — ZERO — 2026-08-27
 
 ### Added
 
@@ -10,3 +10,19 @@ All notable changes to this project will be documented in this file.
 - Basic dictionary lookup
 - Command-line interface
 - Word translation and part-of-speech display
+
+## [v0.1.1] — ZERO ONE — 2026-08-27
+
+### Added
+- Added an English README.
+- Added handling for missing phonetic symbols, parts of speech, and translation information.
+- Added centralized version management.
+
+### Changed
+- Updated the Chinese README.
+- Renamed the Python package from cli_dict to Tao_Dict to align with the project name.
+- Removed the redundant non-modular dict.py test version from the source code.
+
+### Fixed
+- Fixed an error caused by empty input.
+- Fixed a crash caused by missing part-of-speech information in some dictionary entries.

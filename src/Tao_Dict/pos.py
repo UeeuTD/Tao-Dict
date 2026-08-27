@@ -15,6 +15,9 @@ POS_MAP = {
 
 def parse_pos(pos):
     """将 ECDICT 的 POS 字符串转换成人类可读形式。"""
+    if not pos:
+        return []
+    
     result = []
 
     parts = pos.split("/")
