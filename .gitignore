@@ -1,0 +1,8 @@
+.vscode/
+dict.db
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.env

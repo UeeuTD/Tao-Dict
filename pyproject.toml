@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cli-dict"
+version = "0.1.0"
+description = "A command-line English-Chinese dictionary based on ECDICT"
+requires-python = ">=3.9"
+
+authors = [
+    { name = "TaoDao" }
+]
+
+license = "MIT"
+
+[project.urls]
+Homepage = "https://github.com/UeeuTD/Tao-dict"
+Repository = "https://github.com/UeeuTD/Tao-dict"
+Issues = "https://github.com/UeeuTD/Tao-dict/issues"
+
+[project.scripts]
+dict = "cli_dict.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
